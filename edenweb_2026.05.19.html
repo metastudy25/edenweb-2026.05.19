@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이든웹진 - 2026년 5월 19일</title>
+    <style>
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+            line-height: 1.6;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+        }
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #ffffff;
+            padding: 50px 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 34px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+        .header p {
+            margin: 12px 0 0;
+            color: #ecf0f1;
+            font-size: 16px;
+            font-weight: 400;
+        }
+        .d-day-badges {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+        }
+        .badge {
+            background: rgba(255, 255, 255, 0.15);
+            color: #fff;
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 15px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .intro {
+            padding: 40px 35px;
+            font-size: 17px;
+            color: #4a5568;
+            border-bottom: 1px solid #edf2f7;
+            text-align: center;
+            word-break: keep-all;
+            line-height: 1.7;
+        }
+        .content {
+            padding: 40px;
+        }
+        .section {
+            margin-bottom: 40px;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 35px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 6px;
+            height: 100%;
+        }
+        .section:nth-child(1)::before { background-color: #3498db; }
+        .section:nth-child(2)::before { background-color: #2ecc71; }
+        .section:nth-child(3)::before { background-color: #e67e22; }
+        .section:nth-child(4)::before { background-color: #9b59b6; }
+        
+        .section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+        }
+        .section-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: #2d3748;
+            margin-top: 0;
+            margin-bottom: 20px;
+            word-break: keep-all;
+            line-height: 1.4;
+        }
+        .section-text {
+            font-size: 16.5px;
+            color: #4a5568;
+            margin-bottom: 25px;
+            word-break: keep-all;
+            line-height: 1.7;
+        }
+        .quote-box {
+            background: #f8fafc;
+            border-radius: 10px;
+            padding: 20px 25px;
+            border-left: 4px solid #cbd5e0;
+        }
+        .quote-en {
+            font-size: 15px;
+            margin-bottom: 8px;
+            font-family: 'Georgia', serif;
+            font-style: italic;
+            color: #718096;
+        }
+        .quote-ko {
+            font-size: 15.5px;
+            font-weight: 600;
+            color: #2b6cb0;
+        }
+        .quote-author {
+            display: block;
+            margin-top: 12px;
+            font-size: 13.5px;
+            color: #a0aec0;
+            text-align: right;
+            font-weight: 500;
+        }
+        .highlight {
+            font-weight: 700;
+            color: #2b6cb0;
+            background-color: #ebf8ff;
+            padding: 0 4px;
+            border-radius: 4px;
+        }
+        .footer {
+            background: #f1f5f9;
+            padding: 45px 30px;
+            text-align: center;
+            color: #64748b;
+            font-size: 14.5px;
+            border-top: 1px solid #e2e8f0;
+        }
+        .footer strong {
+            color: #334155;
+            font-weight: 800;
+            display: block;
+            margin-bottom: 12px;
+            font-size: 19px;
+        }
+        .footer .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+        .footer .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .footer p {
+            margin: 0;
+            line-height: 1.6;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header class="header">
+        <h1>이든웹진</h1>
+        <p>2026년 5월 19일 화요일, 스스로 길을 만들어가는 당신을 응원합니다.</p>
+        <div class="d-day-badges">
+            <span class="badge">수능 D-184</span>
+            <span class="badge">1학기 기말고사 D-37</span>
+        </div>
+    </header>
+
+    <div class="intro">
+        5월의 따사로운 봄볕이 점차 초여름의 열기로 바뀌어가고 있습니다. 무거워지는 날씨 속에서도 흔들림 없이 책상 앞을 지키며 치열한 하루를 엮어가고 있는 수험생 여러분과, 그 여정을 누구보다 깊은 애정으로 지켜보시는 학부모님들께 진심 어린 응원의 마음을 전합니다.<br><br>
+        반복되는 일상 속에서 때로는 길을 잃은 것 같고, 때로는 마음이 무너져 내릴 때도 있을 것입니다. 오늘 이 웹진이 지친 마음에 작은 위로가 되고, 다시 굳건하게 나아갈 수 있는 따뜻한 길잡이가 되기를 소망합니다.
+    </div>
+
+    <main class="content">
+        <!-- Section 1 -->
+        <article class="section">
+            <h2 class="section-title">잠시 길을 잃었다 해도, 목적지를 향한 당신의 나침반은 여전히 올바른 곳을 가리키고 있습니다.</h2>
+            <div class="section-text">
+                며칠의 공백이 생겼다는 생각에 학원 문을 다시 두드리는 것이 산처럼 거대하게 느껴질 수 있습니다. 조급함과 자책감이 발목을 붙잡는다면, 그 무거운 감정들을 잠시 내려놓으시길 바랍니다. 지금의 멈춤은 완전히 멈춰 선 것이 아니라, 남은 긴 여정을 위해 잠시 숨을 고르고 신발 끈을 고쳐 매는 시간일 뿐입니다. 다시 돌아와 힘차게 펜을 쥘 수 있도록, 우리는 늘 같은 자리에서 가장 따뜻한 마음으로 여러분의 복귀를 기다리고 있습니다.
+            </div>
+            <div class="quote-box">
+                <div class="quote-en">"It is not the mountain we conquer, but ourselves."</div>
+                <div class="quote-ko">우리가 정복하는 것은 산이 아니라 우리 자신이다.</div>
+                <span class="quote-author">- Edmund Hillary (에드먼드 힐러리)</span>
+            </div>
+        </article>
+
+        <!-- Section 2 -->
+        <article class="section">
+            <h2 class="section-title">보이지 않는 곳에서 묵묵히 흘린 땀방울이 모여, 결코 무너지지 않는 견고한 성을 쌓아 올립니다.</h2>
+            <div class="section-text">
+                수능과 기말고사를 앞두고 하루하루 깎아내듯 보내는 시간은 결코 가볍지 않습니다. 매일 아침 졸음과 싸우고, 수많은 유혹을 이겨내며 묵묵히 책을 펼치는 여러분의 일상은 그 자체로 위대한 기적을 만들고 있습니다. 다시 한번 도전하는 N수생 여러분의 절실함과, 끝까지 책상을 지키는 재학생 여러분의 치열한 집념은 머지않아 가장 눈부신 결과로 증명될 것입니다. 스스로가 가진 힘을 믿고, 오늘 하루도 당신만의 굳건한 성을 쌓아 올리십시오.
+            </div>
+            <div class="quote-box">
+                <div class="quote-en">"Great works are performed not by strength but by perseverance."</div>
+                <div class="quote-ko">위대한 업적은 힘이 아니라 끈기로 이루어진다.</div>
+                <span class="quote-author">- Samuel Johnson (새무얼 존슨)</span>
+            </div>
+        </article>
+
+        <!-- Section 3 -->
+        <article class="section">
+            <h2 class="section-title">완벽하지 않은 하루에 실망하며 남몰래 삼킨 한숨은, 당신이 그만큼 간절하다는 빛나는 증거입니다.</h2>
+            <div class="section-text">
+                유난히 집중이 되지 않거나 성적이 뜻대로 오르지 않아 홀로 책상에 엎드려 마음을 달래는 날이 있을 것입니다. 남들은 다 잘 해내는 것만 같아 초라해질 때, 스스로를 다그치기보다는 지금까지 포기하지 않고 버텨온 당신의 어깨를 따뜻하게 감싸 안아주세요. 불안함은 목표를 향한 간절함의 다른 이름일 뿐입니다. 상처받고 흔들리는 이 시간조차 여러분이 더 크고 단단한 열매를 맺기 위한 아름다운 성장통임을 기억해 주시길 바랍니다.
+            </div>
+            <div class="quote-box">
+                <div class="quote-en">"There is a crack in everything. That's how the light gets in."</div>
+                <div class="quote-ko">모든 것에는 갈라진 틈이 있다. 빛은 바로 그곳으로 들어온다.</div>
+                <span class="quote-author">- Leonard Cohen (레너드 코헨)</span>
+            </div>
+        </article>
+
+        <!-- Section 4 -->
+        <article class="section">
+            <h2 class="section-title">지식의 숲을 조망하는 명쾌한 지도, '목차 중심 학습'</h2>
+            <div class="section-text">
+                방대한 양의 공부에 압도되지 않으려면 세부 내용에 매몰되기 전에 전체적인 그림을 먼저 보아야 합니다. <span class="highlight">목차 중심 학습(Table of Contents Learning)</span>은 세부 내용을 암기하기 전 교과서의 대단원, 중단원, 소단원 목차를 먼저 외우고 백지에 적어 지식의 전체적인 뼈대를 세우는 방법입니다. 자신이 배우는 내용이 전체 흐름 속에서 어디에 위치하는지 체계적으로 분류하게 되어 정보 검색과 인출이 훨씬 쉬워집니다. 튼튼한 뼈대 위에 살을 붙여 나가는 학습법으로 여러분의 노력을 완벽한 실력으로 직결시켜 보십시오.
+            </div>
+            <div class="quote-box">
+                <div class="quote-en">"Good order is the foundation of all things."</div>
+                <div class="quote-ko">좋은 질서는 모든 것의 기초이다.</div>
+                <span class="quote-author">- Edmund Burke (에드먼드 버크)</span>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <strong>이든관리형학습센터 미사이든학원 황붕주 원장 드림</strong>
+        <div class="contact-info">
+            <span>📍 미사강변대로 80 그린프라자 7층</span>
+            <span>📞 010-8442-2817</span>
+        </div>
+        <p>
+            수험 생활이라는 고독하고 긴 마라톤, 여러분은 결코 혼자가 아닙니다.<br>
+            이든이 여러분의 든든한 조력자가 되어 목표에 닿는 그날까지 끝까지 함께 걷겠습니다.
+        </p>
+    </footer>
+</div>
+
+</body>
+</html>
